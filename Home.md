@@ -7,9 +7,9 @@
 
 1. Create virtual environs and activate it:
 
-    * `python3.8 -m venv venv`
+    * `python3.8 -m venv open-bus-gtfs-etl/venv`
 
-    * `. venv/bin/activate`
+    * `. open-bus-gtfs-etl/venv/bin/activate`
 
 1. Install requirement packages and install open-bus-stride-db package 
 

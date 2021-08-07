@@ -19,4 +19,6 @@
 
     * `python -m pip install -e open-bus-stride-db`
 
-`echo "export SQLALCHEMY_URL=postgresql://postgres:123456@localhost" > open-bus-gtfs-etl/.env`
+1. Create .env file with database connection string: 
+
+    * `echo "export SQLALCHEMY_URL=postgresql://postgres:123456@localhost" > open-bus-gtfs-etl/.env`

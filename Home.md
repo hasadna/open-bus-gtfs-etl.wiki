@@ -1,16 +1,22 @@
 # Installation
+1. Clone both repositories: open-bus-gtfs-etl and open-bus-stride-db:
 
-`git clone https://github.com/hasadna/open-bus-gtfs-etl.git`
+    * `git clone https://github.com/hasadna/open-bus-gtfs-etl.git`
 
-`git clone https://github.com/hasadna/open-bus-stride-db.git`
+    * `git clone https://github.com/hasadna/open-bus-stride-db.git`
 
-`python3.8 -m venv venv`
+1. Create virtual environs and activate it:
 
-`. venv/bin/activate`
+    * `python3.8 -m venv venv`
 
-`python -m pip install -r open-bus-stride-db/requirements.txt`
+    * `. venv/bin/activate`
 
-`python -m pip install -r open-bus-gtfs-etl/requirements.txt`
-`python -m pip install -e open-bus-stride-db`
+1. Install requirement packages and install open-bus-stride-db package 
+
+    * `python -m pip install -r open-bus-stride-db/requirements.txt`
+
+    * `python -m pip install -r open-bus-gtfs-etl/requirements.txt`
+
+    * `python -m pip install -e open-bus-stride-db`
 
 `echo "export SQLALCHEMY_URL=postgresql://postgres:123456@localhost" > open-bus-gtfs-etl/.env`

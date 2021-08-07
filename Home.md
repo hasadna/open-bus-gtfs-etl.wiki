@@ -34,13 +34,18 @@ before executing the app, you need to activate the virtual environment and the .
 `python -m open_bus_gtfs_etl.cli --help`
 
 
-> Usage: python -m open_bus_gtfs_etl.cli [OPTIONS] COMMAND [ARGS]...
+    Usage: python -m open_bus_gtfs_etl.cli [OPTIONS] COMMAND [ARGS]...
 
-> Options:
->   --help  Show this message and exit.
+    Options:
 
-> Commands:
->   analyze-gtfs-stat       Analyze GTFS files into stat route and trips
->   create-gtfs-metadata    Create metadata file of existed GTFS files
->   download-gtfs           Download GTFS file from MOT FTP server
->   upload-gtfs-stat-to-db  Main endpoint for GTFS ETL.
+      --help  Show this message and exit.
+
+    Commands:
+
+      `analyze-gtfs-stat`       Analyze GTFS files into stat route and trips
+
+      `create-gtfs-metadata`   Create metadata file of existed GTFS files
+
+      `download-gtfs`           Download GTFS file from MOT FTP server
+
+      `upload-gtfs-stat-to-db`  Main endpoint for GTFS ETL.
